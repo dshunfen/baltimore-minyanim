@@ -1,7 +1,7 @@
 // Entry point: reads incoming texts from the Gmail inbox and replies to each one.
 // Texts arrive as emails, either forwarded by Google Voice or through a carrier's
 // email-to-text gateway. The services that answer them live in their own files:
-// minyanim.js, zmanim.js and directory.js.
+// minyanim.js, zmanim.js and directory.js. reminders.js sends scheduled texts.
 
 const GOOGLE_VOICE_DOMAIN = "@txt.voice.google.com"
 const TEXT_GATEWAY_EMAIL_MAP = {
@@ -37,7 +37,7 @@ function checkInbox() {
           if (input === "linetest" && isGoogleVoice(msg)) {
             sendLineBreakTest(msg);
           } else {
-            const replies = repliesFor(input);
+            const replies = reminderReplies(input, msg) || repliesFor(input);
             if (!replies) {
               // Not a request: mark it read so later checks don't look at it again.
               msg.markRead();
@@ -95,12 +95,13 @@ function sendLineBreakTest(msg) {
 }
 
 // Run once from the editor after deploying: replaces this project's triggers with
-// CHECKS_PER_MINUTE one-minute triggers on checkInbox.
+// CHECKS_PER_MINUTE one-minute triggers on checkInbox, plus the reminder triggers.
 function installTriggers() {
   ScriptApp.getProjectTriggers().forEach(trigger => ScriptApp.deleteTrigger(trigger));
   for (let i = 0; i < CHECKS_PER_MINUTE; i++) {
     ScriptApp.newTrigger("checkInbox").timeBased().everyMinutes(1).create();
   }
+  installReminderTriggers();
 }
 
 // The trigger created before the services were merged still calls this name.

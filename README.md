@@ -39,6 +39,7 @@ Heinemann 6:20 AM
   Google Voice sends back as a text:
   - `inbox.js` reads the inbox, picks the service for each text and sends replies.
   - `minyanim.js`, `zmanim.js` and `directory.js` are the three services.
+  - `reminders.js` sends scheduled reminder texts to a registered phone.
   - Deploy with `clasp push` from the repo root.
 
 ## Contact
