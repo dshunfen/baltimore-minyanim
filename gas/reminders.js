@@ -13,12 +13,19 @@ const REMINDERS = [
 ]
 
 // Handles the registration text. Returns null for anything else.
+// The first phone to register keeps the reminders: once an address is stored,
+// later attempts are ignored, so nobody else who texts the number can redirect
+// them. To move them to another phone, delete the REMINDER_ADDRESS property first.
 function reminderReplies(input, msg) {
   if (input !== REMINDER_REGISTER_COMMAND || !isGoogleVoice(msg)) {
     return null;
   }
-  const address = (msg.getFrom().match(/<([^>]+)>/) || [null, msg.getFrom()])[1].trim();
-  PropertiesService.getScriptProperties().setProperty("REMINDER_ADDRESS", address);
+  const properties = PropertiesService.getScriptProperties();
+  const registered = properties.getProperty("REMINDER_ADDRESS");
+  if (registered && registered !== senderAddress(msg)) {
+    return null;
+  }
+  properties.setProperty("REMINDER_ADDRESS", senderAddress(msg));
   return ["Reminders will be sent to this phone."];
 }
 

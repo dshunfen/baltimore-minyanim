@@ -162,7 +162,14 @@ function gatewayText(msg) {
 // Google Voice forwards each incoming text as an email from a per-sender
 // @txt.voice.google.com address; replying to that email sends a text back.
 function isGoogleVoice(msg) {
-  return msg.getFrom().toLowerCase().includes(GOOGLE_VOICE_DOMAIN);
+  return senderAddress(msg).endsWith(GOOGLE_VOICE_DOMAIN);
+}
+
+// The bare address from a From header such as: "(410) 555-0100" <123@example.com>.
+// Only the address counts, so a display name can't pass itself off as a sender.
+function senderAddress(msg) {
+  const from = msg.getFrom();
+  return (from.match(/<([^>]+)>\s*$/) || [null, from])[1].trim().toLowerCase();
 }
 
 // The forwarded email wraps the text in Google Voice links and a footer, so the
