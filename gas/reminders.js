@@ -9,7 +9,7 @@ const REMINDER_REGISTER_COMMAND = "remind me"
 const REMINDERS = [
   // hour is 0-23 in the project's time zone; the trigger fires within about
   // 15 minutes of the minute given.
-  { weekDay: "WEDNESDAY", hour: 7, minute: 30, handler: "sendLearningReminder", text: "Reminder: text R' Millrod to see if he can learn" },
+  { weekDay: "WEDNESDAY", hour: 19, minute: 30, handler: "sendLearningReminder", text: "Reminder: text R' Millrod to see if he can learn" },
 ]
 
 // Handles the registration text. Returns null for anything else.
