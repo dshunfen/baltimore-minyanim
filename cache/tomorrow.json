@@ -5,18 +5,22 @@
   ],
   [
     "Agudath Israel of Baltimore",
+    "6:05 am"
+  ],
+  [
+    "Shomrei Emunah Congregation",
     "6:10 am"
   ],
   [
-    "Kehillas Shaarei Avodah",
-    "6:15 am"
+    "Bnai Jacob Shaarei Zion Congregation",
+    "6:10 am"
   ],
   [
     "Mercaz Torah U'Tefillah (Eichenstein's)",
     "6:15 am"
   ],
   [
-    "Shearith Israel Congregation (Glen Avenue Shul)",
+    "Agudah of Greenspring",
     "6:15 am"
   ],
   [
@@ -24,12 +28,12 @@
     "6:15 am"
   ],
   [
-    "Arugas HaBosem (Rabbi Taubs)",
-    "6:20 am"
+    "Pikesville Jewish Congregation",
+    "6:15 am"
   ],
   [
-    "Bnai Jacob Shaarei Zion Congregation",
-    "6:20 am"
+    "Shearith Israel Congregation (Glen Avenue Shul)",
+    "6:15 am"
   ],
   [
     "Kehilath B'nai Torah",
@@ -44,12 +48,16 @@
     "6:20 am"
   ],
   [
-    "Agudah of Greenspring",
+    "Kehillas Shaarei Avodah",
     "6:20 am"
   ],
   [
-    "Shomrei Emunah Congregation",
+    "Ohr Yisroel",
     "6:20 am"
+  ],
+  [
+    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
+    "6:25 am"
   ],
   [
     "Chabad of Park Heights",
@@ -57,10 +65,6 @@
   ],
   [
     "Darchei Tzedek",
-    "6:30 am"
-  ],
-  [
-    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
     "6:30 am"
   ],
   [
@@ -80,32 +84,28 @@
     "6:30 am"
   ],
   [
-    "Ohr Yisroel",
+    "Ohel Moshe",
     "6:30 am"
   ],
   [
-    "Aish Kodesh",
+    "Arugas HaBosem (Rabbi Taubs)",
+    "6:30 am"
+  ],
+  [
+    "Suburban Orthodox Congregation Toras Chaim",
+    "6:30 am"
+  ],
+  [
+    "Beth Abranham Congregation Tzeirah Anash",
     "6:35 am"
-  ],
-  [
-    "Ohel Moshe",
-    "6:35 am"
-  ],
-  [
-    "Beit Yaakov",
-    "6:40 am"
-  ],
-  [
-    "Kehillas Meor HaTorah",
-    "6:40 am"
   ],
   [
     "Bnai Jacob Shaarei Zion Congregation",
-    "6:40 am"
+    "6:35 am"
   ],
   [
-    "Ohel Yakov",
-    "6:42 am"
+    "Aish Kodesh",
+    "6:40 am"
   ],
   [
     "Khal Bais Nosson",
@@ -117,14 +117,6 @@
   ],
   [
     "Ner Tamid",
-    "6:45 am"
-  ],
-  [
-    "Suburban Orthodox Congregation Toras Chaim",
-    "6:45 am"
-  ],
-  [
-    "The Adas: Chofetz Chaim Adas Bnei Israel",
     "6:45 am"
   ],
   [
@@ -144,27 +136,27 @@
     "6:45 am"
   ],
   [
-    "Beth Abranham Congregation Tzeirah Anash",
+    "Beit Yaakov",
     "6:45 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "6:49 am"
-  ],
-  [
-    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
-    "6:49 am"
-  ],
-  [
     "Agudath Israel of Baltimore",
-    "6:50 am"
+    "6:45 am"
+  ],
+  [
+    "Kol Torah",
+    "6:45 am"
+  ],
+  [
+    "Shomrei Emunah Congregation",
+    "6:45 am"
+  ],
+  [
+    "Ohel Yakov",
+    "6:48 am"
   ],
   [
     "BH and Mesivta of Baltimore (Dirshu Minyan)",
-    "6:50 am"
-  ],
-  [
-    "Community Kollel Tiferes Moshe Aryeh",
     "6:50 am"
   ],
   [
@@ -172,15 +164,7 @@
     "6:50 am"
   ],
   [
-    "Kol Torah",
-    "6:50 am"
-  ],
-  [
-    "Ohr Hamizrach Congregation Sephardic synagogue",
-    "6:50 am"
-  ],
-  [
-    "The Shul at the Lubavitch Center",
+    "Mercaz Torah U'Tefillah (Eichenstein's)",
     "6:50 am"
   ],
   [
@@ -188,11 +172,15 @@
     "6:50 am"
   ],
   [
-    "Shomrei Emunah Congregation",
+    "Kehillas Meor HaTorah",
     "6:50 am"
   ],
   [
-    "Kol Torah",
+    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
+    "6:50 am"
+  ],
+  [
+    "The Adas: Chofetz Chaim Adas Bnei Israel",
     "6:55 am"
   ],
   [
@@ -204,6 +192,14 @@
     "7:00 am"
   ],
   [
+    "Bais Medrash of Ranchleigh",
+    "7:00 am"
+  ],
+  [
+    "Community Kollel Tiferes Moshe Aryeh",
+    "7:00 am"
+  ],
+  [
     "Kedushas Yisrael",
     "7:00 am"
   ],
@@ -212,7 +208,15 @@
     "7:00 am"
   ],
   [
+    "Ohr Hamizrach Congregation Sephardic synagogue",
+    "7:00 am"
+  ],
+  [
     "Shomrei Mishmeres Hakodesh",
+    "7:00 am"
+  ],
+  [
+    "The Shul at the Lubavitch Center",
     "7:00 am"
   ],
   [
@@ -237,7 +241,15 @@
   ],
   [
     "Machzikei Torah (Sternhills)",
-    "7:05 am"
+    "7:10 am"
+  ],
+  [
+    "Kol Torah",
+    "7:10 am"
+  ],
+  [
+    "Ohr Yisroel",
+    "7:10 am"
   ],
   [
     "Ner Israel Rabbinical College",
@@ -260,6 +272,10 @@
     "7:15 am"
   ],
   [
+    "Shomrei Emunah Congregation",
+    "7:15 am"
+  ],
+  [
     "Agudath Israel of Baltimore",
     "7:20 am"
   ],
@@ -269,10 +285,6 @@
   ],
   [
     "Kol Torah",
-    "7:20 am"
-  ],
-  [
-    "Ohr Hamizrach Congregation Sephardic synagogue",
     "7:20 am"
   ],
   [
@@ -288,14 +300,6 @@
     "7:20 am"
   ],
   [
-    "Shomrei Emunah Congregation",
-    "7:20 am"
-  ],
-  [
-    "Ohr Yisroel",
-    "7:20 am"
-  ],
-  [
     "Bais Haknesses Ohr HaChaim",
     "7:30 am"
   ],
@@ -305,6 +309,10 @@
   ],
   [
     "Community Kollel Tiferes Moshe Aryeh",
+    "7:30 am"
+  ],
+  [
+    "Darchei Tzedek",
     "7:30 am"
   ],
   [
@@ -341,10 +349,6 @@
   ],
   [
     "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "7:45 am"
-  ],
-  [
-    "Darchei Tzedek",
     "7:45 am"
   ],
   [
@@ -412,7 +416,7 @@
     "9:00 am"
   ],
   [
-    "Shomrei Emunah Congregation",
+    "Agudath Israel of Baltimore",
     "9:00 am"
   ],
   [
@@ -421,6 +425,10 @@
   ],
   [
     "Mercaz Torah U'Tefillah (Eichenstein's)",
+    "9:15 am"
+  ],
+  [
+    "Shomrei Emunah Congregation",
     "9:15 am"
   ],
   [
@@ -436,15 +444,15 @@
     "10:00 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "12:27 pm"
-  ],
-  [
     "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
-    "12:28 pm"
+    "12:30 pm"
   ],
   [
     "Kol Torah",
+    "12:30 pm"
+  ],
+  [
+    "Mercaz Torah U'Tefillah (Eichenstein's)",
     "12:30 pm"
   ],
   [
@@ -592,15 +600,15 @@
     "4:00 pm"
   ],
   [
-    "Bnai Jacob Shaarei Zion Congregation",
+    "Kol Torah",
+    "4:25 pm"
+  ],
+  [
+    "Darchei Tzedek",
     "4:25 pm"
   ],
   [
     "Beit Yaakov",
-    "4:25 pm"
-  ],
-  [
-    "Shearith Israel Congregation (Glen Avenue Shul)",
     "4:25 pm"
   ],
   [
@@ -624,15 +632,7 @@
     "4:29 pm"
   ],
   [
-    "Kol Torah",
-    "4:30 pm"
-  ],
-  [
     "Bais Haknesses Ohr HaChaim",
-    "4:30 pm"
-  ],
-  [
-    "Darchei Tzedek",
     "4:30 pm"
   ],
   [
@@ -652,6 +652,10 @@
     "4:30 pm"
   ],
   [
+    "Bnai Jacob Shaarei Zion Congregation",
+    "4:30 pm"
+  ],
+  [
     "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
     "4:30 pm"
   ],
@@ -668,11 +672,11 @@
     "4:30 pm"
   ],
   [
-    "Derech Chaim",
+    "Ohel Moshe",
     "4:30 pm"
   ],
   [
-    "Beth Abranham Congregation Tzeirah Anash",
+    "Derech Chaim",
     "4:30 pm"
   ],
   [
@@ -712,11 +716,15 @@
     "4:35 pm"
   ],
   [
-    "Ohel Moshe",
+    "Shearith Israel Congregation (Glen Avenue Shul)",
     "4:35 pm"
   ],
   [
     "Ohr Yisroel",
+    "4:35 pm"
+  ],
+  [
+    "Beth Abranham Congregation Tzeirah Anash",
     "4:35 pm"
   ],
   [
