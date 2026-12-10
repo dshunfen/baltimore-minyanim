@@ -1,11 +1,23 @@
 [
   [
-    "Shomrei Emunah Congregation",
+    "Shearith Israel Congregation (Glen Avenue Shul)",
+    "6:00 am"
+  ],
+  [
+    "Kol Torah",
     "6:00 am"
   ],
   [
     "Agudath Israel of Baltimore",
     "6:05 am"
+  ],
+  [
+    "Shearith Israel Congregation (Glen Avenue Shul)",
+    "6:05 am"
+  ],
+  [
+    "Bais Medrash of Summit Park (Bais Dovid)",
+    "6:10 am"
   ],
   [
     "Shomrei Emunah Congregation",
@@ -16,7 +28,11 @@
     "6:10 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
+    "Kehilath B'nai Torah",
+    "6:10 am"
+  ],
+  [
+    "Kehillas Shaarei Avodah",
     "6:15 am"
   ],
   [
@@ -24,31 +40,11 @@
     "6:15 am"
   ],
   [
-    "Kol Torah",
-    "6:15 am"
-  ],
-  [
-    "Pikesville Jewish Congregation",
-    "6:15 am"
-  ],
-  [
-    "Shearith Israel Congregation (Glen Avenue Shul)",
-    "6:15 am"
-  ],
-  [
-    "Kehilath B'nai Torah",
+    "Arugas HaBosem (Rabbi Taubs)",
     "6:20 am"
   ],
   [
-    "Pikesville Jewish Congregation",
-    "6:20 am"
-  ],
-  [
-    "Bais Medrash of Summit Park (Bais Dovid)",
-    "6:20 am"
-  ],
-  [
-    "Kehillas Shaarei Avodah",
+    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
     "6:20 am"
   ],
   [
@@ -56,8 +52,8 @@
     "6:20 am"
   ],
   [
-    "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
-    "6:25 am"
+    "Beit Yaakov",
+    "6:30 am"
   ],
   [
     "Chabad of Park Heights",
@@ -80,7 +76,7 @@
     "6:30 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
+    "Shearith Israel Congregation (Glen Avenue Shul)",
     "6:30 am"
   ],
   [
@@ -88,12 +84,24 @@
     "6:30 am"
   ],
   [
-    "Arugas HaBosem (Rabbi Taubs)",
+    "Suburban Orthodox Congregation Toras Chaim",
     "6:30 am"
   ],
   [
-    "Suburban Orthodox Congregation Toras Chaim",
-    "6:30 am"
+    "Agudath Israel of Baltimore",
+    "6:35 am"
+  ],
+  [
+    "Aish Kodesh",
+    "6:35 am"
+  ],
+  [
+    "Kol Torah",
+    "6:35 am"
+  ],
+  [
+    "Bais Medrash of Ranchleigh",
+    "6:35 am"
   ],
   [
     "Beth Abranham Congregation Tzeirah Anash",
@@ -104,7 +112,15 @@
     "6:35 am"
   ],
   [
-    "Aish Kodesh",
+    "Beit Yaakov",
+    "6:40 am"
+  ],
+  [
+    "Kehillas Meor HaTorah",
+    "6:40 am"
+  ],
+  [
+    "Shomrei Emunah Congregation",
     "6:40 am"
   ],
   [
@@ -112,11 +128,11 @@
     "6:44 am"
   ],
   [
-    "Bais Medrash of Ranchleigh",
+    "Ner Tamid",
     "6:45 am"
   ],
   [
-    "Ner Tamid",
+    "The Adas: Chofetz Chaim Adas Bnei Israel",
     "6:45 am"
   ],
   [
@@ -128,30 +144,6 @@
     "6:45 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "6:45 am"
-  ],
-  [
-    "Shearith Israel Congregation (Glen Avenue Shul)",
-    "6:45 am"
-  ],
-  [
-    "Beit Yaakov",
-    "6:45 am"
-  ],
-  [
-    "Agudath Israel of Baltimore",
-    "6:45 am"
-  ],
-  [
-    "Kol Torah",
-    "6:45 am"
-  ],
-  [
-    "Shomrei Emunah Congregation",
-    "6:45 am"
-  ],
-  [
     "Ohel Yakov",
     "6:48 am"
   ],
@@ -160,11 +152,19 @@
     "6:50 am"
   ],
   [
+    "Community Kollel Tiferes Moshe Aryeh",
+    "6:50 am"
+  ],
+  [
     "Derech Chaim",
     "6:50 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
+    "Ohr Hamizrach Congregation Sephardic synagogue",
+    "6:50 am"
+  ],
+  [
+    "The Shul at the Lubavitch Center",
     "6:50 am"
   ],
   [
@@ -172,16 +172,8 @@
     "6:50 am"
   ],
   [
-    "Kehillas Meor HaTorah",
-    "6:50 am"
-  ],
-  [
     "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
-    "6:50 am"
-  ],
-  [
-    "The Adas: Chofetz Chaim Adas Bnei Israel",
-    "6:55 am"
+    "6:51 am"
   ],
   [
     "The New Shul",
@@ -192,15 +184,11 @@
     "7:00 am"
   ],
   [
-    "Bais Medrash of Ranchleigh",
-    "7:00 am"
-  ],
-  [
-    "Community Kollel Tiferes Moshe Aryeh",
-    "7:00 am"
-  ],
-  [
     "Kedushas Yisrael",
+    "7:00 am"
+  ],
+  [
+    "Kol Torah",
     "7:00 am"
   ],
   [
@@ -208,15 +196,7 @@
     "7:00 am"
   ],
   [
-    "Ohr Hamizrach Congregation Sephardic synagogue",
-    "7:00 am"
-  ],
-  [
     "Shomrei Mishmeres Hakodesh",
-    "7:00 am"
-  ],
-  [
-    "The Shul at the Lubavitch Center",
     "7:00 am"
   ],
   [
@@ -232,19 +212,19 @@
     "7:00 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "7:00 am"
-  ],
-  [
     "Ahavat Shalom",
     "7:00 am"
   ],
   [
-    "Machzikei Torah (Sternhills)",
-    "7:10 am"
+    "Suburban Orthodox Congregation Toras Chaim",
+    "7:00 am"
   ],
   [
-    "Kol Torah",
+    "Machzikei Torah (Sternhills)",
+    "7:05 am"
+  ],
+  [
+    "Agudath Israel of Baltimore",
     "7:10 am"
   ],
   [
@@ -252,15 +232,15 @@
     "7:10 am"
   ],
   [
+    "Mercaz Torah U'Tefillah (Eichenstein's)",
+    "7:15 am"
+  ],
+  [
     "Ner Israel Rabbinical College",
     "7:15 am"
   ],
   [
     "Tzeirah Anash",
-    "7:15 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
     "7:15 am"
   ],
   [
@@ -276,10 +256,6 @@
     "7:15 am"
   ],
   [
-    "Agudath Israel of Baltimore",
-    "7:20 am"
-  ],
-  [
     "Beth Tfiloh Congregation",
     "7:20 am"
   ],
@@ -288,15 +264,19 @@
     "7:20 am"
   ],
   [
+    "Ohel Moshe",
+    "7:20 am"
+  ],
+  [
+    "Ohr Hamizrach Congregation Sephardic synagogue",
+    "7:20 am"
+  ],
+  [
     "Kehillas Ohr Yisrael of Baltimore",
     "7:20 am"
   ],
   [
     "Arugas HaBosem (Rabbi Taubs)",
-    "7:20 am"
-  ],
-  [
-    "Ohel Moshe",
     "7:20 am"
   ],
   [
@@ -324,10 +304,6 @@
     "7:30 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "7:30 am"
-  ],
-  [
     "Bnai Jacob Shaarei Zion Congregation",
     "7:45 am"
   ],
@@ -348,19 +324,11 @@
     "7:45 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "7:45 am"
-  ],
-  [
     "Ohel Moshe",
     "7:50 am"
   ],
   [
     "Agudath Israel of Baltimore",
-    "8:00 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
     "8:00 am"
   ],
   [
@@ -374,10 +342,6 @@
   [
     "Yeshiva Tiferes Hatorah",
     "8:05 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "8:15 am"
   ],
   [
     "Bais Haknesses Ohr HaChaim",
@@ -396,23 +360,11 @@
     "8:30 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "8:30 am"
-  ],
-  [
     "Shomrei Emunah Congregation",
     "8:30 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "8:45 am"
-  ],
-  [
     "Suburban Orthodox Congregation Toras Chaim",
-    "9:00 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
     "9:00 am"
   ],
   [
@@ -424,24 +376,8 @@
     "9:15 am"
   ],
   [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "9:15 am"
-  ],
-  [
     "Shomrei Emunah Congregation",
     "9:15 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "9:30 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "9:45 am"
-  ],
-  [
-    "Mercaz Torah U'Tefillah (Eichenstein's)",
-    "10:00 am"
   ],
   [
     "Khal Ahavas Yisroel Tzemach Tzedek (KAYTT)",
@@ -622,10 +558,6 @@
   [
     "Agudah of Greenspring",
     "4:28 pm"
-  ],
-  [
-    "Cong Beth Abraham Hertzberg's",
-    "4:29 pm"
   ],
   [
     "Congregation Ohel Levi Yitzchok (Bais Lubavitch)",
