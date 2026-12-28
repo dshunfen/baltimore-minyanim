@@ -125,10 +125,10 @@ function filterAndChunkReplies(sourceList, startTime, pagesize, useShulMap=true,
   }
   const timesList = sourceList
     .filter(([_, time]) => time >= startTime)
-    .map(([key, time]) => {
+    .map(([key, time, location]) => {
       const t = shortTime(time)
       if(useShulMap) {
-        return [SHUL_MAP[key], t]
+        return [shulLabel(key, location), t]
       }
       return [key, t]
     })

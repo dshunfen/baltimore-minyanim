@@ -144,6 +144,27 @@ const SHUL_MAP = {
   'wealcatch insurance': "Wealcatch"
 }
 
+// Short forms of the places within a shul that the cache names for a minyan
+// (currently only Mercaz, which spreads its minyanim over several buildings).
+const MINYAN_LOCATION_LABELS = {
+  'Main Beis Medrash': "Main",
+  'Tent': "Tent",
+  '"New House" - Ground Level': "New Hse Ground",
+  '"New House" - Upper Beis Medrash': "New Hse Upper",
+  'Ezras Nashim': "Ezras Nashim",
+  'Old Shul': "Old Shul",
+}
+
+// The name a minyan goes by in a reply, e.g. "Eichenstein (Tent)". A place the
+// table doesn't know yet is shown as written, cut short, so it isn't lost.
+function shulLabel(shul, location) {
+  const name = SHUL_MAP[shul];
+  if (!name || !location) {
+    return name;
+  }
+  return `${name} (${MINYAN_LOCATION_LABELS[location] || location.slice(0, 16)})`;
+}
+
 function minyanimReplies(input) {
   if (input === "help") {
     return MINYANIM_HELP;
@@ -174,9 +195,9 @@ function fetchBJLMinyanim(file) {
   const url = `${MINYAN_CACHE_URL_PREFIX}/${file}.json`;
   const res = UrlFetchApp.fetch(url).getContentText();
   return JSON.parse(res)
-    .map(([shul, timeStr]) => {
+    .map(([shul, timeStr, location]) => {
       const [, time] = parseDateTime(timeStr.toLowerCase());
-      return [shul, time];
+      return [shul, time, location];
     })
     .filter(([_, time]) => time);
 }

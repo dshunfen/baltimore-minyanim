@@ -27,11 +27,22 @@ const HEADERS = {
   'Referer': 'https://baltimorejewishlife.com/minyanim/',
 };
 
+// BJL's server intermittently drops the TLS handshake, so each request is tried
+// a few times before giving up.
+async function fetchWithRetry(url, headers, attempts = 4) {
+  try {
+    const res = await fetch(url, { headers });
+    if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
+    return res;
+  } catch (err) {
+    if (attempts <= 1) throw err;
+    await new Promise((resolve) => setTimeout(resolve, 2000));
+    return fetchWithRetry(url, headers, attempts - 1);
+  }
+}
+
 async function getJson(path, params) {
-  const url = `${API}${path}?${new URLSearchParams(params)}`;
-  const res = await fetch(url, { headers: HEADERS });
-  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  return res.json();
+  return (await fetchWithRetry(`${API}${path}?${new URLSearchParams(params)}`, HEADERS)).json();
 }
 
 function formatMinutes(minutes) {
@@ -76,9 +87,88 @@ async function scrape(day) {
       all.set(`${minyan.location}|${minutes}`, [minyan.location, minutes]);
     }
   }
+  const mercazLocations = await mercazLocationFinder(date);
   return [...all.values()]
     .sort(([, a], [, b]) => a - b)
-    .map(([shul, minutes]) => [shul, formatMinutes(minutes)]);
+    .map(([shul, minutes]) => {
+      const location = shul.startsWith(MERCAZ_NAME_PREFIX) ? mercazLocations(minutes) : null;
+      // The location, when known, rides along as an optional third element.
+      return location ? [shul, formatMinutes(minutes), location] : [shul, formatMinutes(minutes)];
+    });
+}
+
+// Mercaz (Rabbi Eichenstein's) holds minyanim in several buildings and posts
+// which one beside each minyan on its own calendar. BJL doesn't carry that, so it
+// is looked up there and matched to BJL's entries by time.
+const MERCAZ_NAME_PREFIX = "Mercaz Torah U'Tefillah";
+const MERCAZ_CALENDAR_URL = 'https://myshul.com/mercaz/calendar';
+// Sun-relative minyanim are computed separately by each site and land a few
+// minutes apart (BJL 12:37 pm against Mercaz 12:40 pm).
+const MERCAZ_TOLERANCE_MINUTES = 5;
+
+// Parses the JSON value that starts at `start`, wherever it ends.
+function jsonValueAt(text, start) {
+  let depth = 0;
+  let inString = false;
+  for (let i = start; i < text.length; i++) {
+    const ch = text[i];
+    if (inString) {
+      if (ch === '\\') i++;
+      else if (ch === '"') inString = false;
+    } else if (ch === '"') {
+      inString = true;
+    } else if (ch === '[' || ch === '{') {
+      depth++;
+    } else if (ch === ']' || ch === '}') {
+      depth--;
+      if (depth === 0) return JSON.parse(text.slice(start, i + 1));
+    }
+  }
+  throw new Error('unterminated JSON value');
+}
+
+// One page holds every day, so it is fetched once for both today and tomorrow.
+let mercazCalendar;
+function mercazCalendarPage() {
+  mercazCalendar ??= fetchWithRetry(MERCAZ_CALENDAR_URL, { 'User-Agent': HEADERS['User-Agent'] }).then((res) => res.text());
+  return mercazCalendar;
+}
+
+// Returns a function from a minyan's time (minutes since midnight) to where at
+// Mercaz it is held, or null when the calendar doesn't settle it. A failure to
+// read the calendar only costs the locations, never the scrape.
+async function mercazLocationFinder(date) {
+  let items;
+  try {
+    const html = await mercazCalendarPage();
+    const dayAt = html.indexOf(`"${date}":{"ymd"`);
+    if (dayAt < 0) throw new Error(`no entry for ${date}`);
+    items = jsonValueAt(html, html.indexOf('"items":', dayAt) + '"items":'.length);
+  } catch (err) {
+    console.warn(`Mercaz locations unavailable for ${date}: ${err.message}`);
+    return () => null;
+  }
+  const minyanim = items
+    .filter((item) => item.subtext)
+    .flatMap((item) => (item.static_times?.length ? item.static_times : [item.display_time])
+      .map((time) => ({ minutes: clockMinutes(`T${to24Hour(time)}`), location: item.subtext, fixed: item.time_mode === 'static' })));
+  return (minutes) => {
+    // A clock-time minyan must match exactly; two at the same time in different
+    // places (7:00 Shacharis and a 7:00 Netz minyan) can't be told apart.
+    const exact = new Set(minyanim.filter((m) => m.fixed && m.minutes === minutes).map((m) => m.location));
+    if (exact.size) return exact.size === 1 ? [...exact][0] : null;
+    const nearest = minyanim
+      .filter((m) => !m.fixed && Math.abs(m.minutes - minutes) <= MERCAZ_TOLERANCE_MINUTES)
+      .sort((a, b) => Math.abs(a.minutes - minutes) - Math.abs(b.minutes - minutes))[0];
+    return nearest ? nearest.location : null;
+  };
+}
+
+// "6:45am" -> "06:45"
+function to24Hour(time) {
+  const [, h, m, meridiem] = time.match(/(\d{1,2}):(\d{2})\s*(am|pm)/i);
+  const hour = (Number(h) % 12) + (meridiem.toLowerCase() === 'pm' ? 12 : 0);
+  return `${String(hour).padStart(2, '0')}:${m}`;
 }
 
 // The date (in Baltimore) that a scrape of `day` describes, as YYYY-MM-DD.
